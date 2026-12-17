@@ -1,163 +1,163 @@
 {
   "servers": [
     {
-      "name": "Server 1 [AE]",
-      "country": "United Arab Emirates",
-      "country_code": "AE",
-      "vless": "vless://50414e45-4c5f-5a45-5553-5a447647929f@77.232.140.7:443?path=/stream/PANEL_ZEUS/5a447647929f&security=tls&encryption=none&insecure=0&host=bbz1x6eau6gs.88bahpu62r.workers.dev&type=ws&allowInsecure=0&sni=bbz1x6eau6gs.88bahpu62r.workers.dev#Server%201%20%5BAE%5D",
-      "latencyMs": 785,
-      "downloadMbps": 28.84
+      "name": "Server 1 [US]",
+      "country": "United States",
+      "country_code": "US",
+      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.19.229.21:8080?host=free.nadun.store&path=%2F&security=none&type=ws#Server%201%20%5BUS%5D",
+      "latencyMs": 583,
+      "downloadMbps": 16.95
     },
     {
       "name": "Server 2 [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.138.33:2083?fp=chrome&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws#Server%202%20%5BUS%5D",
-      "latencyMs": 796,
-      "downloadMbps": 26.69
+      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.32.47:8080?encryption=none&host=free.nadun.store&path=/&security=none&type=ws#Server%202%20%5BUS%5D",
+      "latencyMs": 618,
+      "downloadMbps": 17.31
     },
     {
-      "name": "Server 3 [US]",
-      "country": "United States",
-      "country_code": "US",
-      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?host=site.check-looks.space&security=tls&sni=site.check-looks.space&type=ws&fp=qq#Server%203%20%5BUS%5D",
-      "latencyMs": 864,
-      "downloadMbps": 27.08
+      "name": "Server 3 [DE]",
+      "country": "Germany",
+      "country_code": "DE",
+      "vless": "vless://a8f26491-1297-40b8-bbec-8d2213fca049@de132.tcpnet.fun:443?path=/shop/checkout/merge&security=tls&encryption=none&host=de132.tcpnet.fun&type=ws&sni=de132.tcpnet.fun#Server%203%20%5BDE%5D",
+      "latencyMs": 850,
+      "downloadMbps": 20.16
     },
     {
-      "name": "Server 4 [US]",
-      "country": "United States",
-      "country_code": "US",
-      "vless": "vless://14288ba3-e8e7-4287-bd29-992eb1c40958@104.21.84.217:443?path=%2Fws%23TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&insecure=0&host=ws.holograms.media&fp=chrome&type=ws&allowInsecure=0&sni=ws.holograms.media#Server%204%20%5BUS%5D",
-      "latencyMs": 967,
-      "downloadMbps": 26.17
+      "name": "Server 4 [DE]",
+      "country": "Germany",
+      "country_code": "DE",
+      "vless": "vless://2ddcac5c-b95b-43fb-b378-beb5e7897cca@de1g.klen.team:443?encryption=none&type=ws&security=tls&sni=de1g.klen.team&fp=firefox&alpn=http%2F1.1&path=%2Fstatic%2Fmedia%2FGMACzRPz8XD9zd9q8Q8.bin#Server%204%20%5BDE%5D",
+      "latencyMs": 958,
+      "downloadMbps": 20.46
     },
     {
-      "name": "Server 5 [CA]",
+      "name": "Server 5 [NL]",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "vless": "vless://43BCAE0A-10A6-4003-8615-BD510F4215BA@167.17.70.66:443?path=/700gvl-us-free&security=tls&encryption=none&insecure=0&host=fr-free.fastestrelay.com&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#Server%205%20%5BNL%5D",
+      "latencyMs": 1062,
+      "downloadMbps": 21.71
+    },
+    {
+      "name": "Server 6 [CA]",
       "country": "Canada",
       "country_code": "CA",
-      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Server%205%20%5BCA%5D",
-      "latencyMs": 960,
-      "downloadMbps": 22.95
-    },
-    {
-      "name": "Server 6 [US]",
-      "country": "United States",
-      "country_code": "US",
-      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.20.69:8080?fp=unsafe&host=free.nadun.store&path=%2F&security=none&type=ws#Server%206%20%5BUS%5D",
-      "latencyMs": 682,
-      "downloadMbps": 13.67
+      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@162.159.152.118:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=safari#Server%206%20%5BCA%5D",
+      "latencyMs": 1145,
+      "downloadMbps": 18.23
     },
     {
       "name": "Server 7 [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.19.229.21:8080?host=free.nadun.store&path=%2F&security=none&type=ws#Server%207%20%5BUS%5D",
-      "latencyMs": 725,
-      "downloadMbps": 13.89
+      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.205:2083?path=/&security=tls&encryption=none&insecure=1&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=1&sni=site.check-looks.space#Server%207%20%5BUS%5D",
+      "latencyMs": 1146,
+      "downloadMbps": 18.18
     },
     {
-      "name": "Server 8 [US]",
-      "country": "United States",
-      "country_code": "US",
-      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.118.43:8080?host=free.nadun.store&path=%2F&security=none&type=ws#Server%208%20%5BUS%5D",
-      "latencyMs": 664,
-      "downloadMbps": 13.11
+      "name": "Server 8 [CA]",
+      "country": "Canada",
+      "country_code": "CA",
+      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Server%208%20%5BCA%5D",
+      "latencyMs": 1142,
+      "downloadMbps": 18.12
     },
     {
       "name": "Server 9 [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.32.47:8080?encryption=none&host=free.nadun.store&path=/&security=none&type=ws#Server%209%20%5BUS%5D",
-      "latencyMs": 734,
-      "downloadMbps": 13.35
+      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.138.33:2083?fp=chrome&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws#Server%209%20%5BUS%5D",
+      "latencyMs": 1180,
+      "downloadMbps": 18.4
     },
     {
-      "name": "Server 10 [US]",
-      "country": "United States",
-      "country_code": "US",
-      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.205:2083?path=/&security=tls&encryption=none&insecure=1&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=1&sni=site.check-looks.space#Server%2010%20%5BUS%5D",
-      "latencyMs": 765,
-      "downloadMbps": 13.65
+      "name": "Server 10 [AE]",
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "vless": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?security=none&type=ws&path=%2F&host=uae.unixzone.us#Server%2010%20%5BAE%5D",
+      "latencyMs": 723,
+      "downloadMbps": 13.34
     },
     {
       "name": "Server 11 [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.24.196.20:8080?fp=unsafe&host=free.nadun.store&path=%2F&security=none&type=ws#Server%2011%20%5BUS%5D",
-      "latencyMs": 764,
-      "downloadMbps": 13.06
+      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@159.112.235.52:2083?security=tls&type=ws&path=%2F&host=site.check-looks.space&sni=site.check-looks.space&fp=chrome#Server%2011%20%5BUS%5D",
+      "latencyMs": 1088,
+      "downloadMbps": 15.05
     },
     {
       "name": "Server 12 [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.67.75.172:8080?fp=unsafe&host=free.nadun.store&path=%2F&security=none&type=ws#Server%2012%20%5BUS%5D",
-      "latencyMs": 785,
-      "downloadMbps": 13.18
+      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.118.43:8080?host=free.nadun.store&path=%2F&security=none&type=ws#Server%2012%20%5BUS%5D",
+      "latencyMs": 1603,
+      "downloadMbps": 14.7
     },
     {
-      "name": "Server 13 [US]",
-      "country": "United States",
-      "country_code": "US",
-      "vless": "vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@99.86.77.60:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&sni=d18hybc8il36ui.cloudfront.net&type=ws#Server%2013%20%5BUS%5D",
-      "latencyMs": 715,
-      "downloadMbps": 9.66
+      "name": "Server 13 [NL]",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "vless": "vless://43BCAE0A-10A6-4003-8615-BD510F4215BA@fr-free.fastestrelay.com:443?path=/700gvl-us-free&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#Server%2013%20%5BNL%5D",
+      "latencyMs": 1066,
+      "downloadMbps": 9.57
     },
     {
       "name": "Server 14 [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.12.54:8080?fp=unsafe&host=free.nadun.store&path=%2F&security=none&type=ws#Server%2014%20%5BUS%5D",
-      "latencyMs": 770,
-      "downloadMbps": 9.69
+      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@support.zoom.us:8080?fp=chrome&host=free.nadun.store&path=%2F&security=none&type=ws#Server%2014%20%5BUS%5D",
+      "latencyMs": 627,
+      "downloadMbps": 4.53
     },
     {
       "name": "Server 15 [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@support.zoom.us:8080?fp=chrome&host=free.nadun.store&path=%2F&security=none&type=ws#Server%2015%20%5BUS%5D",
-      "latencyMs": 773,
-      "downloadMbps": 5.18
+      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.67.118.45:2083?type=ws&security=tls&sni=site.check-looks.space#Server%2015%20%5BUS%5D",
+      "latencyMs": 1057,
+      "downloadMbps": 4.11
     },
     {
-      "name": "Server 16 [US]",
-      "country": "United States",
-      "country_code": "US",
-      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@159.112.235.52:2083?security=tls&type=ws&path=%2F&host=site.check-looks.space&sni=site.check-looks.space&fp=chrome#Server%2016%20%5BUS%5D",
-      "latencyMs": 731,
-      "downloadMbps": 3.55
+      "name": "Server 16 [FR]",
+      "country": "France",
+      "country_code": "FR",
+      "vless": "vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@152.228.162.19:80?path=/vless/&security=none&encryption=none&type=ws#Server%2016%20%5BFR%5D",
+      "latencyMs": 468,
+      "downloadMbps": 2.49
     },
     {
       "name": "Server 17 [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.67.118.45:2083?type=ws&security=tls&sni=site.check-looks.space#Server%2017%20%5BUS%5D",
-      "latencyMs": 907,
-      "downloadMbps": 2.87
+      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.157.48:2083?security=tls&sni=site.check-looks.space&fp=chrome&type=ws&host=site.check-looks.space#Server%2017%20%5BUS%5D",
+      "latencyMs": 1169,
+      "downloadMbps": 0.52
     },
     {
       "name": "Server 18 [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Server%2018%20%5BUS%5D",
-      "latencyMs": 642,
-      "downloadMbps": 1.18
+      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?host=site.check-looks.space&security=tls&sni=site.check-looks.space&type=ws&fp=qq#Server%2018%20%5BUS%5D",
+      "latencyMs": 1101,
+      "downloadMbps": 0.47
     },
     {
-      "name": "Server 19 [CA]",
-      "country": "Canada",
-      "country_code": "CA",
-      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@162.159.152.118:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=safari#Server%2019%20%5BCA%5D",
-      "latencyMs": 713,
-      "downloadMbps": 1.23
-    },
-    {
-      "name": "Server 20 [US]",
+      "name": "Server 19 [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://73cb2e66-0fe3-463d-96b5-ddc2ffbb7050@lay-prairie-corporation-lines.trycloudflare.com:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=lay-prairie-corporation-lines.trycloudflare.com&type=ws&headerType=none&host=lay-prairie-corporation-lines.trycloudflare.com&path=/AXiiovrXQp#Server%2020%20%5BUS%5D",
-      "latencyMs": 735,
+      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Server%2019%20%5BUS%5D",
+      "latencyMs": 1126,
+      "downloadMbps": 0.38
+    },
+    {
+      "name": "Server 20 [RU]",
+      "country": "Russia",
+      "country_code": "RU",
+      "vless": "vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@185.86.147.204:14443?path=/euapws&security=tls&alpn=http/1.1&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=ras.rtkdvbr.cc#Server%2020%20%5BRU%5D",
+      "latencyMs": 1359,
       "downloadMbps": 0.0
     },
     {
@@ -165,319 +165,287 @@
       "country": "Canada",
       "country_code": "CA",
       "vless": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@66.163.113.9:443?security=tls&encryption=none&insecure=0&host=kuruish.org&headerType=none&type=tcp&allowInsecure=0&sni=kuruish.org#Server%201%20Iran%20Special%20%5BCA%5D",
-      "latencyMs": 319,
-      "downloadMbps": 47.34
+      "latencyMs": 488,
+      "downloadMbps": 48.54
     },
     {
-      "name": "Server 2 Iran Special [FR]",
+      "name": "Server 2 Iran Special [JP]",
+      "country": "Japan",
+      "country_code": "JP",
+      "vless": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@85.234.83.253:443?security=tls&type=tcp#Server%202%20Iran%20Special%20%5BJP%5D",
+      "latencyMs": 509,
+      "downloadMbps": 31.26
+    },
+    {
+      "name": "Server 3 Iran Special [FR]",
       "country": "France",
       "country_code": "FR",
-      "vless": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@45.80.215.8:443?security=tls&sni=kuruish.org&type=tcp#Server%202%20Iran%20Special%20%5BFR%5D",
-      "latencyMs": 563,
-      "downloadMbps": 31.29
-    },
-    {
-      "name": "Server 3 Iran Special [DE]",
-      "country": "Germany",
-      "country_code": "DE",
-      "vless": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?security=tls&sni=kuruish.org&type=tcp#Server%203%20Iran%20Special%20%5BDE%5D",
-      "latencyMs": 547,
-      "downloadMbps": 30.09
-    },
-    {
-      "name": "Server 4 Iran Special [JP]",
-      "country": "Japan",
-      "country_code": "JP",
-      "vless": "vless://6b486cc9-9f5a-43cf-a707-798a25845e19@168.110.21.56:18457?security=none&type=tcp#Server%204%20Iran%20Special%20%5BJP%5D",
-      "latencyMs": 294,
-      "downloadMbps": 22.01
-    },
-    {
-      "name": "Server 5 Iran Special [NL]",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "vless": "vless://fb29fb77-c176-4c1d-aa0a-3a31895fe9dc@baseshield.comparecarprices.org:443?path=/media/ws/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=baseshield.comparecarprices.org#Server%205%20Iran%20Special%20%5BNL%5D",
+      "vless": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@45.80.215.8:443?security=tls&sni=kuruish.org&type=tcp#Server%203%20Iran%20Special%20%5BFR%5D",
       "latencyMs": 616,
-      "downloadMbps": 30.64
+      "downloadMbps": 22.44
     },
     {
-      "name": "Server 6 Iran Special [JP]",
-      "country": "Japan",
-      "country_code": "JP",
-      "vless": "vless://df147a2e-1ec9-4020-9a17-1b3808c1888b@168.110.21.56:18458?security=none&type=tcp#Server%206%20Iran%20Special%20%5BJP%5D",
-      "latencyMs": 296,
-      "downloadMbps": 21.72
-    },
-    {
-      "name": "Server 7 Iran Special [DE]",
+      "name": "Server 4 Iran Special [DE]",
       "country": "Germany",
       "country_code": "DE",
-      "vless": "vless://a8f26491-1297-40b8-bbec-8d2213fca049@48.102.219.181:443?encryption=none&security=tls&sni=de132.tcpnet.fun&fp=chrome&type=ws&path=/shop/checkout/merge#Server%207%20Iran%20Special%20%5BDE%5D",
-      "latencyMs": 624,
-      "downloadMbps": 29.69
+      "vless": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?security=tls&sni=kuruish.org&type=tcp#Server%204%20Iran%20Special%20%5BDE%5D",
+      "latencyMs": 642,
+      "downloadMbps": 21.48
     },
     {
-      "name": "Server 8 Iran Special [JP]",
-      "country": "Japan",
-      "country_code": "JP",
-      "vless": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@85.234.83.253:443?security=tls&type=tcp#Server%208%20Iran%20Special%20%5BJP%5D",
-      "latencyMs": 661,
-      "downloadMbps": 21.56
+      "name": "Server 5 Iran Special [US]",
+      "country": "United States",
+      "country_code": "US",
+      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.67.75.172:8080?fp=unsafe&host=free.nadun.store&path=%2F&security=none&type=ws#Server%205%20Iran%20Special%20%5BUS%5D",
+      "latencyMs": 600,
+      "downloadMbps": 17.15
     },
     {
-      "name": "Server 9 Iran Special [AE]",
-      "country": "United Arab Emirates",
-      "country_code": "AE",
-      "vless": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?security=none&type=ws&path=%2F&host=uae.unixzone.us&sni=uae.unixzone.us#Server%209%20Iran%20Special%20%5BAE%5D",
-      "latencyMs": 548,
-      "downloadMbps": 17.51
+      "name": "Server 6 Iran Special [US]",
+      "country": "United States",
+      "country_code": "US",
+      "vless": "vless://50414e45-4c5f-5a45-5553-e3ef93c2a017@188.114.99.0:443?path=/stream/PANEL_ZEUS/e3ef93c2a017&security=tls&encryption=none&insecure=0&host=hkzjvkegufss.raigit.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=hkzjvkegufss.raigit.workers.dev#Server%206%20Iran%20Special%20%5BUS%5D",
+      "latencyMs": 835,
+      "downloadMbps": 19.79
+    },
+    {
+      "name": "Server 7 Iran Special [US]",
+      "country": "United States",
+      "country_code": "US",
+      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.12.54:8080?fp=unsafe&host=free.nadun.store&path=%2F&security=none&type=ws#Server%207%20Iran%20Special%20%5BUS%5D",
+      "latencyMs": 639,
+      "downloadMbps": 16.88
+    },
+    {
+      "name": "Server 8 Iran Special [US]",
+      "country": "United States",
+      "country_code": "US",
+      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.20.69:8080?fp=unsafe&host=free.nadun.store&path=%2F&security=none&type=ws#Server%208%20Iran%20Special%20%5BUS%5D",
+      "latencyMs": 568,
+      "downloadMbps": 15.18
+    },
+    {
+      "name": "Server 9 Iran Special [US]",
+      "country": "United States",
+      "country_code": "US",
+      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.30.133:8080?host=free.nadun.store&path=%2F&type=ws#Server%209%20Iran%20Special%20%5BUS%5D",
+      "latencyMs": 633,
+      "downloadMbps": 15.14
     },
     {
       "name": "Server 10 Iran Special [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.30.133:8080?host=free.nadun.store&path=%2F&type=ws#Server%2010%20Iran%20Special%20%5BUS%5D",
-      "latencyMs": 811,
-      "downloadMbps": 13.63
+      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.148.244:8080?type=ws&host=free.nadun.store&path=/#Server%2010%20Iran%20Special%20%5BUS%5D",
+      "latencyMs": 654,
+      "downloadMbps": 15.14
     },
     {
-      "name": "Server 11 Iran Special [US]",
+      "name": "Server 11 Iran Special [AU]",
+      "country": "Australia",
+      "country_code": "AU",
+      "vless": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@82.117.225.12:443?security=tls&sni=kuruish.org&type=tcp#Server%2011%20Iran%20Special%20%5BAU%5D",
+      "latencyMs": 739,
+      "downloadMbps": 15.84
+    },
+    {
+      "name": "Server 12 Iran Special [HK]",
+      "country": "Hong Kong",
+      "country_code": "HK",
+      "vless": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@91.199.84.134:443?security=tls&sni=ekb.eg&type=tcp#Server%2012%20Iran%20Special%20%5BHK%5D",
+      "latencyMs": 823,
+      "downloadMbps": 16.64
+    },
+    {
+      "name": "Server 13 Iran Special [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@170.114.45.6:8080?host=free.nadun.store&path=%2F&security=none&type=ws#Server%2011%20Iran%20Special%20%5BUS%5D",
-      "latencyMs": 793,
-      "downloadMbps": 13.06
-    },
-    {
-      "name": "Server 12 Iran Special [IN]",
-      "country": "India",
-      "country_code": "IN",
-      "vless": "vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?security=none&type=ws&path=%2Fvless&host=13.140.56.100#Server%2012%20Iran%20Special%20%5BIN%5D",
-      "latencyMs": 604,
-      "downloadMbps": 8.41
-    },
-    {
-      "name": "Server 13 Iran Special [AE]",
-      "country": "United Arab Emirates",
-      "country_code": "AE",
-      "vless": "vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#Server%2013%20Iran%20Special%20%5BAE%5D",
-      "latencyMs": 603,
-      "downloadMbps": 2.08
+      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.24.196.20:8080?fp=unsafe&host=free.nadun.store&path=%2F&security=none&type=ws#Server%2013%20Iran%20Special%20%5BUS%5D",
+      "latencyMs": 574,
+      "downloadMbps": 11.8
     },
     {
       "name": "Server 14 Iran Special [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.16.117.43:2083?path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Server%2014%20Iran%20Special%20%5BUS%5D",
-      "latencyMs": 715,
-      "downloadMbps": 1.0
+      "vless": "vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?type=ws&host=ds6fb3q8fg3nh.cloudfront.net&path=/put#Server%2014%20Iran%20Special%20%5BUS%5D",
+      "latencyMs": 776,
+      "downloadMbps": 13.97
     },
     {
-      "name": "Server 15 Iran Special [PL]",
-      "country": "Poland",
-      "country_code": "PL",
-      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@185.193.30.94:2083?path=/&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Server%2015%20Iran%20Special%20%5BPL%5D",
-      "latencyMs": 728,
-      "downloadMbps": 0.99
+      "name": "Server 15 Iran Special [AE]",
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "vless": "vless://50414e45-4c5f-5a45-5553-5a447647929f@77.232.140.7:443?path=/stream/PANEL_ZEUS/5a447647929f&security=tls&encryption=none&insecure=0&host=bbz1x6eau6gs.88bahpu62r.workers.dev&type=ws&allowInsecure=0&sni=bbz1x6eau6gs.88bahpu62r.workers.dev#Server%2015%20Iran%20Special%20%5BAE%5D",
+      "latencyMs": 1186,
+      "downloadMbps": 15.14
     },
     {
       "name": "Server 16 Iran Special [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.13:2083?path=/&security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#Server%2016%20Iran%20Special%20%5BUS%5D",
-      "latencyMs": 711,
-      "downloadMbps": 0.95
+      "vless": "vless://cf9b375b-0eff-4762-b312-1ed73c051940@cf.meiqiu816.top:2083?encryption=none&security=tls&sni=cf.meiqiu816.top&fp=chrome&type=ws&host=cf.meiqiu816.top&path=%2Fcfws#Server%2016%20Iran%20Special%20%5BUS%5D",
+      "latencyMs": 524,
+      "downloadMbps": 4.54
     },
     {
-      "name": "Server 17 Iran Special [US]",
-      "country": "United States",
-      "country_code": "US",
-      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#Server%2017%20Iran%20Special%20%5BUS%5D",
-      "latencyMs": 720,
-      "downloadMbps": 0.92
+      "name": "Server 17 Iran Special [IN]",
+      "country": "India",
+      "country_code": "IN",
+      "vless": "vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?security=none&type=ws&path=%2Fvless&host=13.140.56.100#Server%2017%20Iran%20Special%20%5BIN%5D",
+      "latencyMs": 698,
+      "downloadMbps": 2.75
     },
     {
-      "name": "Server 18 Iran Special [IR]",
-      "country": "Iran",
-      "country_code": "IR",
-      "vless": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Server%2018%20Iran%20Special%20%5BIR%5D",
-      "latencyMs": 788,
-      "downloadMbps": 0.96
+      "name": "Server 18 Iran Special [AE]",
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "vless": "vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#Server%2018%20Iran%20Special%20%5BAE%5D",
+      "latencyMs": 756,
+      "downloadMbps": 0.82
     },
     {
       "name": "Server 19 Iran Special [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://fecaa28f-119e-47de-a80d-dc7c4a0b7b82@104.18.1.1:443?security=tls&fp=chrome&sni=hzzxxy.online&type=ws&headerType=none&host=hzzxxy.online&path=/ws#Server%2019%20Iran%20Special%20%5BUS%5D",
-      "latencyMs": 444,
-      "downloadMbps": 0.18
+      "vless": "vless://ccf77c73-e06f-4bca-8fa7-08806ada8360@104.25.140.242:443?path=/ef76a487a3a6a1fb?ed=2560&security=tls&alpn=http/1.1&encryption=none&fm={\"tcp\":[{\"settings\":{\"lengths\":[\"0\",\"104\",\"1\"],\"delays\":[\"0\"],\"packets\":\"tlshello\",\"maxSplit\":\"0\"},\"type\":\"fragment\"},{\"settings\":{\"lengths\":[\"114\",\"1\"],\"delays\":[\"1\"],\"packets\":\"1-1\",\"maxSplit\":\"11\"},\"type\":\"fragment\"}]}&insecure=0&host=micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev#Server%2019%20Iran%20Special%20%5BUS%5D",
+      "latencyMs": 828,
+      "downloadMbps": 0.0
     },
     {
-      "name": "Server 20 Iran Special [US]",
-      "country": "United States",
-      "country_code": "US",
-      "vless": "vless://18cf8db1-9f86-43f7-baa0-382efb7f2dfa@38.107.232.36:80?path=/vless/&security=none&encryption=none&type=ws#Server%2020%20Iran%20Special%20%5BUS%5D",
-      "latencyMs": 100,
+      "name": "Server 20 Iran Special [GB]",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "vless": "vless://9e20b04d-5a81-4e16-b421-01e502f0aac6@57.129.132.223:80?path=%2Fvless%2F&security=none&encryption=none&host=google.com&type=ws#Server%2020%20Iran%20Special%20%5BGB%5D",
+      "latencyMs": 911,
       "downloadMbps": 0.0
     },
     {
       "name": "Server 1 Fast [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://9045d71f-4157-4cbd-a129-f7992926f4b6@129.146.138.113:58?security=none&type=tcp&sni=xinxuanx.duckdns.org#Server%201%20Fast%20%5BUS%5D",
-      "latencyMs": 135,
-      "downloadMbps": 62.56
+      "vless": "vless://148f4c48-f8a2-4d27-bf8d-a3fed6f62dc7@20.94.203.228:443?fp=chrome&path=%2Fray&security=tls&sni=20.94.203.228.nip.io&type=ws#Server%201%20Fast%20%5BUS%5D",
+      "latencyMs": 73,
+      "downloadMbps": 62.44
     },
     {
       "name": "Server 2 Fast [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://9045d71f-4157-4cbd-a129-f7992926f4b6@xinxuanx.duckdns.org:58?security=none&type=tcp#Server%202%20Fast%20%5BUS%5D",
-      "latencyMs": 167,
-      "downloadMbps": 61.94
+      "vless": "vless://9045d71f-4157-4cbd-a129-f7992926f4b6@129.146.138.113:58?security=none&type=tcp&sni=xinxuanx.duckdns.org#Server%202%20Fast%20%5BUS%5D",
+      "latencyMs": 107,
+      "downloadMbps": 62.28
     },
     {
       "name": "Server 3 Fast [US]",
       "country": "United States",
       "country_code": "US",
-      "vless": "vless://148f4c48-f8a2-4d27-bf8d-a3fed6f62dc7@20.94.203.228:443?fp=chrome&path=%2Fray&security=tls&sni=20.94.203.228.nip.io&type=ws#Server%203%20Fast%20%5BUS%5D",
-      "latencyMs": 246,
-      "downloadMbps": 62.5
+      "vless": "vless://148f4c48-f8a2-4d27-bf8d-a3fed6f62dc7@20.94.203.228.nip.io:443?security=tls&type=ws&path=%2Fray&sni=20.94.203.228.nip.io&fp=chrome#Server%203%20Fast%20%5BUS%5D",
+      "latencyMs": 197,
+      "downloadMbps": 62.53
     },
     {
-      "name": "Server 4 Fast [GB]",
+      "name": "Server 4 Fast [US]",
+      "country": "United States",
+      "country_code": "US",
+      "vless": "vless://9045d71f-4157-4cbd-a129-f7992926f4b6@xinxuanx.duckdns.org:58?security=none&type=tcp#Server%204%20Fast%20%5BUS%5D",
+      "latencyMs": 261,
+      "downloadMbps": 62.51
+    },
+    {
+      "name": "Server 5 Fast [GB]",
       "country": "United Kingdom",
       "country_code": "GB",
-      "vless": "vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&type=tcp&encryption=none#Server%204%20Fast%20%5BGB%5D",
-      "latencyMs": 195,
-      "downloadMbps": 32.54
-    },
-    {
-      "name": "Server 5 Fast [DE]",
-      "country": "Germany",
-      "country_code": "DE",
-      "vless": "vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?security=none&type=tcp&encryption=none#Server%205%20Fast%20%5BDE%5D",
-      "latencyMs": 228,
-      "downloadMbps": 26.11
+      "vless": "vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&type=tcp&encryption=none#Server%205%20Fast%20%5BGB%5D",
+      "latencyMs": 288,
+      "downloadMbps": 22.55
     },
     {
       "name": "Server 6 Fast [FI]",
       "country": "Finland",
       "country_code": "FI",
       "vless": "vless://c57dfe75-f85d-45db-a59a-56ec1563ea84@65.109.182.74:8585?path=%2F&security=none&type=tcp#Server%206%20Fast%20%5BFI%5D",
-      "latencyMs": 262,
-      "downloadMbps": 23.88
+      "latencyMs": 367,
+      "downloadMbps": 17.86
     },
     {
-      "name": "Server 7 Fast [GB]",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "vless": "vless://19f38aea-430c-4cb8-a446-9de155c2713d@140.225.209.132:2083?encryption=none&security=tls&sni=speedtestmark.com&fp=firefox&type=ws&path=/vless-ws#Server%207%20Fast%20%5BGB%5D",
-      "latencyMs": 609,
-      "downloadMbps": 28.86
+      "name": "Server 7 Fast [KR]",
+      "country": "South Korea",
+      "country_code": "KR",
+      "vless": "vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?host=152.69.226.63&security=none&type=ws#Server%207%20Fast%20%5BKR%5D",
+      "latencyMs": 411,
+      "downloadMbps": 17.96
     },
     {
       "name": "Server 8 Fast [DE]",
       "country": "Germany",
       "country_code": "DE",
-      "vless": "vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=%2Fcdn%2Fv3%2Flive%3Fed%23%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#Server%208%20Fast%20%5BDE%5D",
-      "latencyMs": 599,
-      "downloadMbps": 27.43
+      "vless": "vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?security=none&type=tcp&encryption=none#Server%208%20Fast%20%5BDE%5D",
+      "latencyMs": 311,
+      "downloadMbps": 15.84
     },
     {
-      "name": "Server 9 Fast [DE]",
-      "country": "Germany",
-      "country_code": "DE",
-      "vless": "vless://fbe22815-0718-4eae-816f-e91c67d15b54@185.125.50.21:2096?path=%2Fcdn%2Fv3%2Flive&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#Server%209%20Fast%20%5BDE%5D",
-      "latencyMs": 627,
-      "downloadMbps": 27.36
-    },
-    {
-      "name": "Server 10 Fast [US]",
-      "country": "United States",
-      "country_code": "US",
-      "vless": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.148.244:8080?type=ws&host=free.nadun.store&path=/#Server%2010%20Fast%20%5BUS%5D",
-      "latencyMs": 714,
-      "downloadMbps": 13.81
-    },
-    {
-      "name": "Server 11 Fast [VN]",
+      "name": "Server 9 Fast [VN]",
       "country": "Vietnam",
       "country_code": "VN",
-      "vless": "vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?fp=chrome&security=none&type=tcp#Server%2011%20Fast%20%5BVN%5D",
-      "latencyMs": 593,
-      "downloadMbps": 11.99
+      "vless": "vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?fp=chrome&security=none&type=tcp#Server%209%20Fast%20%5BVN%5D",
+      "latencyMs": 460,
+      "downloadMbps": 17.22
     },
     {
-      "name": "Server 12 Fast [KR]",
-      "country": "South Korea",
-      "country_code": "KR",
-      "vless": "vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?host=152.69.226.63&security=none&type=ws#Server%2012%20Fast%20%5BKR%5D",
-      "latencyMs": 606,
-      "downloadMbps": 11.44
+      "name": "Server 10 Fast [DE]",
+      "country": "Germany",
+      "country_code": "DE",
+      "vless": "vless://a8f26491-1297-40b8-bbec-8d2213fca049@48.102.219.181:443?encryption=none&security=tls&sni=de132.tcpnet.fun&fp=chrome&type=ws&path=/shop/checkout/merge#Server%2010%20Fast%20%5BDE%5D",
+      "latencyMs": 778,
+      "downloadMbps": 19.97
+    },
+    {
+      "name": "Server 11 Fast [FR]",
+      "country": "France",
+      "country_code": "FR",
+      "vless": "vless://f5c47e9c-914a-4a91-a81e-a5a77bc10fc1@ov-france1.09vpn.com:80?path=/vless/&security=none&encryption=none&type=ws#Server%2011%20Fast%20%5BFR%5D",
+      "latencyMs": 454,
+      "downloadMbps": 3.71
+    },
+    {
+      "name": "Server 12 Fast [DE]",
+      "country": "Germany",
+      "country_code": "DE",
+      "vless": "vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=%2Fcdn%2Fv3%2Flive%3Fed%23%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#Server%2012%20Fast%20%5BDE%5D",
+      "latencyMs": 785,
+      "downloadMbps": 2.63
     },
     {
       "name": "Server 13 Fast [DE]",
       "country": "Germany",
       "country_code": "DE",
-      "vless": "vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@91.107.246.183:443?encryption=none&path=%2F&security=none&type=ws#Server%2013%20Fast%20%5BDE%5D",
-      "latencyMs": 390,
-      "downloadMbps": 7.33
+      "vless": "vless://fbe22815-0718-4eae-816f-e91c67d15b54@185.125.50.21:2096?path=%2Fcdn%2Fv3%2Flive&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#Server%2013%20Fast%20%5BDE%5D",
+      "latencyMs": 810,
+      "downloadMbps": 2.59
     },
     {
       "name": "Server 14 Fast [DE]",
       "country": "Germany",
       "country_code": "DE",
-      "vless": "vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=none&encryption=none&host=varzesh3.com&type=ws#Server%2014%20Fast%20%5BDE%5D",
-      "latencyMs": 407,
-      "downloadMbps": 7.17
+      "vless": "vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@91.107.246.183:443?encryption=none&path=%2F&security=none&type=ws#Server%2014%20Fast%20%5BDE%5D",
+      "latencyMs": 504,
+      "downloadMbps": 0.26
     },
     {
-      "name": "Server 15 Fast [HK]",
-      "country": "Hong Kong",
-      "country_code": "HK",
-      "vless": "vless://d482e657-ef11-45d1-8fc9-1533a26ae35a@156.226.168.118:56045?security=none&type=tcp#Server%2015%20Fast%20%5BHK%5D",
-      "latencyMs": 439,
-      "downloadMbps": 6.76
-    },
-    {
-      "name": "Server 16 Fast [US]",
-      "country": "United States",
-      "country_code": "US",
-      "vless": "vless://ccf77c73-e06f-4bca-8fa7-08806ada8360@104.25.140.242:443?path=/ef76a487a3a6a1fb?ed=2560&security=tls&alpn=http/1.1&encryption=none&fm={\"tcp\":[{\"settings\":{\"lengths\":[\"0\",\"104\",\"1\"],\"delays\":[\"0\"],\"packets\":\"tlshello\",\"maxSplit\":\"0\"},\"type\":\"fragment\"},{\"settings\":{\"lengths\":[\"114\",\"1\"],\"delays\":[\"1\"],\"packets\":\"1-1\",\"maxSplit\":\"11\"},\"type\":\"fragment\"}]}&insecure=0&host=micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev#Server%2016%20Fast%20%5BUS%5D",
-      "latencyMs": 280,
-      "downloadMbps": 0.0
-    },
-    {
-      "name": "Server 17 Fast [US]",
-      "country": "United States",
-      "country_code": "US",
-      "vless": "vless://148f4c48-f8a2-4d27-bf8d-a3fed6f62dc7@20.94.203.228.nip.io:443?security=tls&type=ws&path=%2Fray&sni=20.94.203.228.nip.io&fp=chrome#Server%2017%20Fast%20%5BUS%5D",
-      "latencyMs": 308,
-      "downloadMbps": 0.0
-    },
-    {
-      "name": "Server 18 Fast [CA]",
-      "country": "Canada",
-      "country_code": "CA",
-      "vless": "vless://2e305ebe-f6e6-4689-b32f-cd04ab5ff541@188.114.96.9:443?path=/vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev&fp=chrome&type=ws&allowInsecure=0&sni=IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV#Server%2018%20Fast%20%5BCA%5D",
-      "latencyMs": 328,
-      "downloadMbps": 0.0
-    },
-    {
-      "name": "Server 19 Fast [NL]",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "vless": "vless://40cc9b52-25b8-4cd5-8b45-715ae26e6baf@sc-thenetherlands1.09vpn.com:80?encryption=none&host=SC-TheNetherlands1.09vpn.com&path=%2Fvless%2F&security=none&type=ws#Server%2019%20Fast%20%5BNL%5D",
-      "latencyMs": 346,
-      "downloadMbps": 0.0
-    },
-    {
-      "name": "Server 20 Fast [DE]",
+      "name": "Server 15 Fast [DE]",
       "country": "Germany",
       "country_code": "DE",
-      "vless": "vless://18535741-e8b3-4b43-9348-785b55936751@ov-germany1.09vpn.com:80/?type=ws&encryption=none&flow=&host=ov-germany1.09vpn.com&path=/vless/#Server%2020%20Fast%20%5BDE%5D",
-      "latencyMs": 364,
+      "vless": "vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=none&encryption=none&host=varzesh3.com&type=ws#Server%2015%20Fast%20%5BDE%5D",
+      "latencyMs": 541,
+      "downloadMbps": 0.25
+    },
+    {
+      "name": "Server 16 Fast [DE]",
+      "country": "Germany",
+      "country_code": "DE",
+      "vless": "vless://18535741-e8b3-4b43-9348-785b55936751@ov-germany1.09vpn.com:80/?type=ws&encryption=none&flow=&host=ov-germany1.09vpn.com&path=/vless/#Server%2016%20Fast%20%5BDE%5D",
+      "latencyMs": 479,
       "downloadMbps": 0.0
     }
   ]
